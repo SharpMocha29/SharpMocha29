@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey, I'm SharpMocha29
 
-<!--
-**SharpMocha29/SharpMocha29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer · speaks Finnish
 
-Here are some ideas to get you started:
+### Daily drivers
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Haskell, Python & SQL, C & Linux, Python & pandas, Perl, TypeScript, React & Node.js
+
+### Languages
+
+- Native English, conversational Thai
+
+### Right now
+
+- 📚 Learning C and C#
+- 🧪 Exploring debugging
+
+### A few things about me
+
+- 💬 Ask me about developer tooling
+- 🔭 Currently building my dotfiles
+
+_Have a good one!_
